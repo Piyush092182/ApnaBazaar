@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff0874">
+<title>ApnaBazaar | Shop Smart, Save More</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#f50970;--pink2:#ff4b91;--purple:#6420a5;--ink:#21112f;--muted:#756b7d;--paper:#fffafd;--line:#f1e5ef;--shadow:0 12px 34px rgba(76,27,75,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:"DM Sans",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1180px,calc(100% - 40px));margin:auto}
+.promo{background:linear-gradient(100deg,#ff3d39,#d50078 48%,#6716a5);color:white;font-size:13px;font-weight:700}
+.promo .container{min-height:38px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navbar{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand-icon{width:43px;height:43px;border-radius:13px;background:linear-gradient(145deg,#ff2b83,#d60068);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 7px 16px #f5097033}
+.brand-name{font:900 27px "Playfair Display",serif;letter-spacing:-.8px}
+.brand-name span{color:var(--pink)}
+.brand small{display:block;text-align:right;font-size:10px;font-weight:700;letter-spacing:.5px;margin-top:-4px}
+.navlinks{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:700}
+.navlinks a{transition:.2s}
+.navlinks a:hover{color:var(--pink)}
+.navlinks .home-link{background:var(--pink);color:#fff;padding:11px 18px;border-radius:28px}
+.search{display:flex;align-items:center;border:1px solid var(--line);background:#fff;border-radius:13px;overflow:hidden;box-shadow:0 4px 14px #3d16400c;min-width:220px}
+.search input{width:100%;min-width:0;border:0;outline:0;padding:12px 13px;font:inherit;font-size:13px}
+.search button{border:0;background:var(--pink);color:white;padding:11px 15px;font-size:17px;cursor:pointer}
+.menu-btn{display:none;border:0;background:#fff;color:var(--ink);font-size:25px;cursor:pointer}
+.hero{position:relative;overflow:hidden;min-height:430px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(255,244,249,.98) 0%,rgba(255,238,247,.91) 43%,rgba(255,228,242,.12) 100%),url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800&q=85") center 38%/cover}
+.hero:after{content:"";position:absolute;width:390px;height:390px;border-radius:50%;background:#ffb5d3;opacity:.35;right:-110px;bottom:-260px}
+.hero-content{position:relative;z-index:1;max-width:650px;padding:64px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border-radius:30px;background:#ffe0ed;color:#a80054;font-size:13px;font-weight:800;margin-bottom:15px}
+.hero h1{font:900 clamp(38px,5.5vw,66px)/1.08 "Playfair Display",serif;letter-spacing:-1.5px}
+.hero h1 span{display:block;color:var(--pink)}
+.hero p{font-size:17px;color:#514454;max-width:480px;margin:17px 0 25px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 23px;border-radius:30px;font-size:14px;font-weight:800;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 9px 20px #f5097033}
+.btn-primary{background:linear-gradient(100deg,var(--pink),#ff3d8e);color:white}
+.btn-light{background:white;color:var(--ink);border:1px solid #f4dce8}
+.hero-note{margin-top:20px;font-size:12px;color:#756477;font-weight:600}
+.benefits{position:relative;z-index:2;margin-top:-28px;background:rgba(255,255,255,.96);border:1px solid #f3e8f0;border-radius:20px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);padding:20px 12px}
+.benefit{display:flex;align-items:center;justify-content:center;gap:12px;padding:4px 14px;border-right:1px solid #e9dce8}
+.benefit:last-child{border:0}
+.benefit-icon{font-size:28px;color:var(--pink)}
+.benefit strong{display:block;font-size:15px}
+.benefit small{display:block;color:var(--muted);font-size:12px}
+.section{padding-top:54px}
+.section-heading{text-align:center;margin-bottom:25px}
+.section-heading h2{font:800 clamp(25px,3vw,34px) "Playfair Display",serif;letter-spacing:-.4px}
+.section-heading h2:after{content:"";display:block;width:58px;height:3px;border-radius:4px;background:var(--pink);margin:10px auto 0}
+.section-heading p{color:var(--muted);font-size:13px;margin-top:7px}
+.stores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.store{position:relative;min-height:205px;border-radius:19px;overflow:hidden;color:white;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s}
+.store:hover{transform:translateY(-6px);box-shadow:0 18px 35px #39143b26}
+.store:before{content:"";position:absolute;inset:0;z-index:-2;background:var(--store-bg)}
+.store:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.67),rgba(0,0,0,.02) 85%)}
+.store.flip{--store-bg:linear-gradient(135deg,#0879ed,#0344a7)}
+.store.amazon{--store-bg:linear-gradient(135deg,#343b45,#111820)}
+.store.myntra{--store-bg:linear-gradient(135deg,#ff4a86,#b80067)}
+.store.ajio{--store-bg:linear-gradient(135deg,#1b426d,#101e3b)}
+.store-symbol{position:absolute;right:19px;top:14px;font-size:53px;font-weight:900;opacity:.2;line-height:1}
+.store-brand{font-size:30px;font-weight:900;letter-spacing:-1px}
+.store-tag{font-size:12px;opacity:.9;margin:3px 0 14px}
+.store-cta{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:#fff;color:#21112f;padding:9px 15px;border-radius:25px;font-size:12px;font-weight:800}
+.store-cta span{color:var(--pink);font-size:16px}
+.categories{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.category{background:#fff;border:1px solid var(--line);border-radius:16px;text-align:center;padding:17px 6px;font-size:12px;font-weight:800;box-shadow:0 5px 18px #39143b08;transition:.2s}
+.category:hover{transform:translateY(-4px);border-color:#ffb5d2;color:var(--pink)}
+.category span{display:block;font-size:29px;margin-bottom:6px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.product{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 18px #39143b08;transition:.2s}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product-image{aspect-ratio:1/1;background:linear-gradient(135deg,#ffe7f0,#f7d8e7);overflow:hidden}
+.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.product:hover .product-image img{transform:scale(1.05)}
+.product-info{padding:13px;display:flex;flex-direction:column;flex:1}
+.product h3{font-size:14px;margin-bottom:4px}
+.product p{font-size:12px;color:var(--muted);flex:1}
+.product-link{margin-top:13px;text-align:center;background:#fff0f6;color:#c90060;border-radius:9px;padding:10px;font-size:12px;font-weight:800}
+.product-link:hover{background:var(--pink);color:white}
+.offer{margin-top:54px;border-radius:22px;padding:34px 24px;text-align:center;color:white;background:radial-gradient(circle at 85% 20%,#ff8fbd 0,transparent 25%),linear-gradient(110deg,#d90069,#7923a9);box-shadow:var(--shadow)}
+.offer h2{font:800 clamp(25px,4vw,36px) "Playfair Display",serif}
+.offer p{margin:8px 0 17px;color:#ffedf5}
+.offer .btn{background:white;color:#9d0757}
+.about-box{max-width:760px;margin:auto;background:white;border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center;color:#625568;box-shadow:0 5px 18px #39143b08}
+.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.contact-links .btn{font-size:13px}
+footer{margin-top:55px;background:#21112f;color:white;padding:32px 20px;text-align:center}
+.footer-brand{font:800 24px "Playfair Display",serif}
+footer p{max-width:720px;margin:10px auto 0;color:#d7cbdc;font-size:12px}
+.footer-copy{margin-top:18px!important;color:#b9a9c0}
+.empty{display:none;grid-column:1/-1;text-align:center;padding:25px;color:var(--muted)}
+@media(max-width:900px){.navbar{flex-wrap:wrap;padding:13px 0}.navlinks{order:3;width:100%;justify-content:center;gap:17px}.search{margin-left:auto}.stores,.products{grid-template-columns:repeat(2,minmax(0,1fr))}.categories{grid-template-columns:repeat(4,minmax(0,1fr))}.benefits{grid-template-columns:repeat(2,1fr);gap:14px}.benefit:nth-child(2){border-right:0}.benefit:nth-child(3),.benefit:nth-child(4){padding-top:12px;border-top:1px solid var(--line)}}
+@media(max-width:600px){.container{width:min(100% - 28px,1180px)}.promo .container{justify-content:center;text-align:center;padding:7px 0}.promo .promo-right{display:none}.navbar{min-height:70px;gap:10px}.brand-name{font-size:23px}.brand-icon{width:38px;height:38px}.search{order:4;width:100%;margin:0}.navlinks{font-size:12px;gap:14px;overflow-x:auto;justify-content:flex-start;padding:3px 0 8px}.navlinks .home-link{padding:8px 12px}.hero{min-height:390px;background-position:58% center}.hero:before{content:"";position:absolute;inset:0;background:rgba(255,244,249,.28)}.hero-content{padding:48px 0}.hero h1{font-size:clamp(36px,10vw,49px)}.hero p{font-size:14px;max-width:310px}.benefits{padding:15px 7px;margin-top:-20px;border-radius:16px}.benefit{justify-content:flex-start;padding:7px 8px;gap:8px}.benefit-icon{font-size:22px}.benefit strong{font-size:12px}.benefit small{font-size:10px}.section{padding-top:40px}.stores{gap:11px}.store{min-height:175px;padding:15px}.store-brand{font-size:24px}.store-symbol{font-size:40px}.store-tag{font-size:10px}.store-cta{font-size:10px;padding:8px 11px}.categories{gap:8px}.category{padding:13px 3px;font-size:10px}.category span{font-size:25px}.products{gap:11px}.product-info{padding:10px}.product h3{font-size:12px}.product p{font-size:11px}.product-link{font-size:11px;padding:9px 5px}.offer{margin-top:40px;padding:27px 16px}.contact-links{flex-direction:column;align-items:stretch}.contact-links .btn{width:100%}}
+</style>
+</head>
+<body>
+<div class="promo"><div class="container"><span>🏷️ ✨ Big Deals&nbsp; | &nbsp;Best Offers&nbsp; | &nbsp;Shop Smart</span><span class="promo-right">🚚 Free Delivery on Top Brands &nbsp;&nbsp; ♥ Save More, Shop More</span></div></div>
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="#" aria-label="ApnaBazaar home"><span class="brand-icon">🛍</span><span><span class="brand-name">Apna<span>Bazaar</span></span><small>SHOP. SAVE. SMILE.</small></span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a class="home-link" href="#">⌂ Home</a><a href="#stores">▣ Stores</a><a href="#cats">▦ Categories</a><a href="#picks">☆ Picks</a><a href="#about">ⓘ About</a><a href="#contact">✉ Contact</a>
+    </nav>
+    <form class="search" id="searchForm" role="search"><input id="searchInput" type="search" placeholder="Search our picks..." aria-label="Search products"><button type="submit" aria-label="Search">⌕</button></form>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container"><div class="hero-content">
+    <div class="eyebrow">♡ Welcome to ApnaBazaar</div>
+    <h1>Everything You Love,<span>All Under One Roof.</span></h1>
+    <p>Shop from your favourite stores in one place and discover great finds, offers and everyday essentials.</p>
+    <div class="actions"><a class="btn btn-primary" href="#stores">Start Shopping <span>→</span></a><a class="btn btn-light" href="#cats">Explore Categories</a></div>
+    <div class="hero-note">✨ One place. Your favourite stores. Easy shopping.</div>
+  </div></div>
+</section>
+
+<main class="container">
+  <section class="benefits" aria-label="Shopping benefits">
+    <div class="benefit"><span class="benefit-icon">✿</span><div><strong>4 Top Stores</strong><small>Flipkart, Amazon, Myntra & Ajio</small></div></div>
+    <div class="benefit"><span class="benefit-icon">⚡</span><div><strong>Great Finds</strong><small>Explore offers at each store</small></div></div>
+    <div class="benefit"><span class="benefit-icon">🛡</span><div><strong>Shop Securely</strong><small>Checkout on the store website</small></div></div>
+    <div class="benefit"><span class="benefit-icon">☺</span><div><strong>Easy Shopping</strong><small>Your stores in one place</small></div></div>
+  </section>
+
+  <section class="section" id="stores">
+    <div class="section-heading"><h2>Shop From Your Favourite Store</h2><p>Choose a store and explore its latest collections.</p></div>
+    <div class="stores">
+      <a class="store flip" href="https://fktr.in/qL85ky2" target="_blank" rel="sponsored noopener"><span class="store-symbol">F</span><span class="store-brand">Flipkart</span><span class="store-tag">Electronics, fashion & more</span><span class="store-cta">Shop Now <span>→</span></span></a>
+      <a class="store amazon" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener"><span class="store-symbol">a</span><span class="store-brand">amazon</span><span class="store-tag">Everything you need</span><span class="store-cta">Shop Now <span>→</span></span></a>
+      <a class="store myntra" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener"><span class="store-symbol">M</span><span class="store-brand">Myntra</span><span class="store-tag">Fashion. Beauty. More.</span><span class="store-cta">Shop Now <span>→</span></span></a>
+      <a class="store ajio" href="https://ajiio.in/4cr4ztx" target="_blank" rel="sponsored noopener"><span class="store-symbol">A</span><span class="store-brand">AJIO</span><span class="store-tag">Trendy styles for you</span><span class="store-cta">Shop Now <span>→</span></span></a>
+    </div>
+  </section>
+
+  <section class="section" id="cats">
+    <div class="section-heading"><h2>Shop By Categories</h2><p>Find the kind of products you are looking for.</p></div>
+    <div class="categories">
+      <a class="category" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener"><span>👗</span>Fashion</a>
+      <a class="category" href="https://fktr.in/qL85ky2" target="_blank" rel="sponsored noopener"><span>📱</span>Electronics</a>
+      <a class="category" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener"><span>💄</span>Beauty</a>
+      <a class="category" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener"><span>🏠</span>Home</a>
+      <a class="category" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener"><span>👟</span>Footwear</a>
+      <a class="category" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener"><span>💎</span>Jewellery</a>
+      <a class="category" href="https://fktr.in/qL85ky2" target="_blank" rel="sponsored noopener"><span>⚽</span>Sports</a>
+      <a class="category" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener"><span>🧸</span>Kids</a>
+    </div>
+  </section>
+
+  <section class="section" id="picks">
+    <div class="section-heading"><h2>Our Shopping Picks</h2><p>A few ideas to get your shopping started.</p></div>
+    <div class="products" id="productGrid">
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=600&fit=crop" alt="Floral summer dress" loading="lazy"></div><div class="product-info"><h3>Floral Summer Dress</h3><p>Explore styles and check the size chart.</p><a class="product-link" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener">View on Myntra →</a></div></article>
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop" alt="Smart watch" loading="lazy"></div><div class="product-info"><h3>Smart Watch</h3><p>Compare features and battery life.</p><a class="product-link" href="https://fktr.in/qL85ky2" target="_blank" rel="sponsored noopener">View on Flipkart →</a></div></article>
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&h=600&fit=crop" alt="Perfume" loading="lazy"></div><div class="product-info"><h3>Luxury Perfume</h3><p>Explore fragrances and bottle sizes.</p><a class="product-link" href="https://ajiio.in/4cr4ztx" target="_blank" rel="sponsored noopener">View on Ajio →</a></div></article>
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop" alt="Casual sneakers" loading="lazy"></div><div class="product-info"><h3>Casual Sneakers</h3><p>Find a style and check the size guide.</p><a class="product-link" href="https://fktr.in/qL85ky2" target="_blank" rel="sponsored noopener">View on Flipkart →</a></div></article>
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600&h=600&fit=crop" alt="Hoop earrings" loading="lazy"></div><div class="product-info"><h3>Hoop Earrings</h3><p>Browse designs and material details.</p><a class="product-link" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener">View on Myntra →</a></div></article>
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?w=600&h=600&fit=crop" alt="Table lamp" loading="lazy"></div><div class="product-info"><h3>Table Lamp</h3><p>Check dimensions and bulb details.</p><a class="product-link" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener">View on Amazon →</a></div></article>
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1543099618-92112f4b62ea?w=600&h=600&fit=crop" alt="Teddy bear" loading="lazy"></div><div class="product-info"><h3>Teddy Bear</h3><p>Check product size and age guidance.</p><a class="product-link" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener">View on Amazon →</a></div></article>
+      <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600&h=600&fit=crop" alt="Finger ring" loading="lazy"></div><div class="product-info"><h3>Finger Ring</h3><p>Browse styles and check ring sizing.</p><a class="product-link" href="https://ajiio.in/4cr4ztx" target="_blank" rel="sponsored noopener">View on Ajio →</a></div></article>
+      <p class="empty" id="noResults">No matching picks found. Try another search.</p>
+    </div>
+  </section>
+
+  <section class="offer"><h2>Find Something You’ll Love</h2><p>Visit your favourite store and explore current prices and offers.</p><a class="btn" href="#stores">Choose Your Store <span>→</span></a></section>
+
+  <section class="section" id="about"><div class="section-heading"><h2>About ApnaBazaar</h2><p>Your favourite shopping destinations, together in one place.</p></div><p class="about-box">ApnaBazaar brings your favourite shopping stores together in one place. Pick a category, choose a store and continue shopping on the store's website. ApnaBazaar is run by Piyush Kumar Singh.</p></section>
+
+  <section class="section" id="contact"><div class="section-heading"><h2>Get In Touch</h2><p>Have a question? Contact us.</p></div><div class="contact-links"><a class="btn btn-primary" href="https://wa.me/918252495340" target="_blank" rel="noopener">WhatsApp Us ↗</a><a class="btn btn-light" href="https://www.instagram.com/_piyushhh_05" target="_blank" rel="noopener">Instagram ↗</a><a class="btn btn-light" href="mailto:Piyushtech1206@gmail.com">Email Us ✉</a></div></section>
+</main>
+
+<footer><div class="footer-brand">ApnaBazaar</div><div>Shop Smart. Save More. Smile More.</div><p>This website contains affiliate links. We may earn a commission when you buy through them, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p><p class="footer-copy">© 2026 ApnaBazaar · Piyush Kumar Singh</p></footer>
+
+<script>
+const searchForm=document.getElementById("searchForm");
+const searchInput=document.getElementById("searchInput");
+const products=[...document.querySelectorAll(".product")];
+const noResults=document.getElementById("noResults");
+function filterProducts(){
+  const query=searchInput.value.trim().toLowerCase();
+  let visible=0;
+  products.forEach(product=>{
+    const match=product.innerText.toLowerCase().includes(query);
+    product.style.display=match?"":"none";
+    if(match) visible++;
+  });
+  noResults.style.display=visible?"none":"block";
+  if(query) document.getElementById("picks").scrollIntoView({behavior:"smooth"});
+}
+searchForm.addEventListener("submit",event=>{event.preventDefault();filterProducts();});
+searchInput.addEventListener("input",filterProducts);
+</script>
+</body>
+</html>
