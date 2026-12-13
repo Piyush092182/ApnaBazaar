@@ -379,15 +379,15 @@ img{max-width:100%;display:block}
 }
 .section-heading p{color:var(--muted);font-size:13.5px;margin-top:8px}
 
-/* Store Cards (Dark Glass + Subtle Brand Glow) */
-.stores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+/* Store Cards (5 Stores Grid: Flipkart, Amazon, Myntra, AJIO, Nykaa) */
+.stores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .store{
   position:relative;
-  min-height:195px;
+  min-height:190px;
   border-radius:18px;
   overflow:hidden;
   color:white;
-  padding:22px;
+  padding:20px;
   display:flex;
   flex-direction:column;
   justify-content:flex-end;
@@ -416,29 +416,30 @@ img{max-width:100%;display:block}
 .store.amazon{--store-bg:linear-gradient(145deg, rgba(245, 158, 11, 0.25), rgba(15, 23, 42, 0.95))}
 .store.myntra{--store-bg:linear-gradient(145deg, rgba(225, 29, 72, 0.35), rgba(15, 23, 42, 0.95))}
 .store.ajio{--store-bg:linear-gradient(145deg, rgba(20, 184, 166, 0.28), rgba(15, 23, 42, 0.95))}
+.store.nykaa{--store-bg:linear-gradient(145deg, rgba(252, 39, 121, 0.38), rgba(15, 23, 42, 0.95))}
 
 .store-symbol{
   position:absolute;
-  right:18px;
-  top:12px;
-  font-size:52px;
+  right:16px;
+  top:10px;
+  font-size:48px;
   font-weight:900;
-  opacity:0.12;
+  opacity:0.13;
   line-height:1;
 }
-.store-brand{font-size:27px;font-weight:800;letter-spacing:-0.6px}
-.store-tag{font-size:12px;color:#cbd5e1;margin:3px 0 15px}
+.store-brand{font-size:24px;font-weight:800;letter-spacing:-0.5px}
+.store-tag{font-size:11.5px;color:#cbd5e1;margin:3px 0 14px}
 .store-cta{
   display:inline-flex;
   align-items:center;
-  gap:7px;
+  gap:6px;
   align-self:flex-start;
   background:rgba(255,255,255,0.1);
   border:1px solid rgba(255,255,255,0.16);
   color:#fff;
-  padding:8px 15px;
+  padding:7px 14px;
   border-radius:25px;
-  font-size:12px;
+  font-size:11.5px;
   font-weight:700;
   transition:background .2s ease;
 }
@@ -613,6 +614,9 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
 }
 
 /* Responsive Breakpoints */
+@media(max-width:1050px){
+  .stores{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 @media(max-width:960px){
   .hero-grid{grid-template-columns:1fr;gap:34px}
   .hero-visual{max-width:520px;margin:auto}
@@ -657,10 +661,11 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
   .section{padding-top:44px}
   .stores{gap:11px}
   .store{min-height:170px;padding:16px}
-  .store-brand{font-size:22px}
-  .store-symbol{font-size:38px}
+  .store-brand{font-size:21px}
+  .store-symbol{font-size:36px}
   .store-tag{font-size:11px}
   .store-cta{font-size:11px;padding:7px 12px}
+  .store:last-child{grid-column:1/-1;min-height:145px}
   .categories{gap:8px}
   .category{padding:14px 4px;font-size:11px}
   .category span{font-size:24px}
@@ -679,7 +684,7 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
 
 <div class="promo">
   <div class="container">
-    <span>🔥 Mega Festive Deals &nbsp;|&nbsp; Live Offers from Flipkart, Amazon, Myntra & Ajio</span>
+    <span>🔥 Mega Festive Deals &nbsp;|&nbsp; Live Offers from Flipkart, Amazon, Myntra, AJIO & Nykaa</span>
     <span class="promo-right">🚚 Free Delivery on Top Brands &nbsp;&nbsp; ✨ Save More, Shop Smart</span>
   </div>
 </div>
@@ -710,7 +715,7 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
     <div class="hero-content reveal">
       <div class="eyebrow">✨ India's Smart Affiliate Hub</div>
       <h1>Everything You Love,<span>All Under One Roof.</span></h1>
-      <p>Discover handpicked deals, trending styles & direct shopping links across India's top trusted stores. Compare and save effortlessly.</p>
+      <p>Discover handpicked deals, trending styles & direct shopping links across India's top 5 trusted stores. Compare and save effortlessly.</p>
       <div class="actions">
         <a class="btn btn-primary haptic" href="#stores">Explore Live Deals <span>→</span></a>
         <a class="btn btn-light haptic" href="#cats">Browse Categories</a>
@@ -748,12 +753,12 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
       </a>
 
       <a href="#picks" class="float-card fc-2 haptic">
-        <div class="fc-icon">👟</div>
+        <div class="fc-icon">💄</div>
         <div class="fc-info">
-          <strong>Casual Sneakers</strong>
-          <span>Up to 50% Off</span>
+          <strong>Beauty & Care</strong>
+          <span>Nykaa Specials</span>
         </div>
-        <span class="fc-badge">Grab</span>
+        <span class="fc-badge">New</span>
       </a>
 
       <a href="#picks" class="float-card fc-3 haptic">
@@ -769,7 +774,7 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
 
 <main class="container">
   <section class="benefits reveal" aria-label="Shopping benefits">
-    <div class="benefit"><span class="benefit-icon">🏪</span><div><strong>4 Top Stores</strong><small>Flipkart, Amazon, Myntra & Ajio</small></div></div>
+    <div class="benefit"><span class="benefit-icon">🏪</span><div><strong>5 Top Stores</strong><small>Flipkart, Amazon, Myntra, AJIO & Nykaa</small></div></div>
     <div class="benefit"><span class="benefit-icon">⚡</span><div><strong>Handpicked Finds</strong><small>Curated daily deals & offers</small></div></div>
     <div class="benefit"><span class="benefit-icon">🛡</span><div><strong>Direct Checkout</strong><small>100% safe on official sites</small></div></div>
     <div class="benefit"><span class="benefit-icon">✨</span><div><strong>Easy Shopping</strong><small>All top stores in one place</small></div></div>
@@ -802,6 +807,12 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
         <span class="store-tag">Trendy styles for you</span>
         <span class="store-cta">Shop Now <span>→</span></span>
       </a>
+      <a class="store nykaa haptic" href="https://bitli.in/WQx0Le5" target="_blank" rel="sponsored noopener">
+        <span class="store-symbol">N</span>
+        <span class="store-brand">NYKAA</span>
+        <span class="store-tag">Beauty, skincare & wellness</span>
+        <span class="store-cta">Shop Now <span>→</span></span>
+      </a>
     </div>
   </section>
 
@@ -810,7 +821,7 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
     <div class="categories">
       <a class="category haptic" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener"><span>👗</span>Fashion</a>
       <a class="category haptic" href="https://fktr.in/qL85ky2" target="_blank" rel="sponsored noopener"><span>📱</span>Electronics</a>
-      <a class="category haptic" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener"><span>💄</span>Beauty</a>
+      <a class="category haptic" href="https://bitli.in/WQx0Le5" target="_blank" rel="sponsored noopener"><span>💄</span>Beauty</a>
       <a class="category haptic" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener"><span>🏠</span>Home</a>
       <a class="category haptic" href="https://myntr.it/nIV6AqT" target="_blank" rel="sponsored noopener"><span>👟</span>Footwear</a>
       <a class="category haptic" href="https://link.amazon/B06GqEc3e" target="_blank" rel="sponsored noopener"><span>💎</span>Jewellery</a>
@@ -857,13 +868,13 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
 
       <article class="product" data-cat="beauty">
         <div class="product-image">
-          <span class="product-badge">AJIO</span>
+          <span class="product-badge">Nykaa</span>
           <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&h=600&fit=crop" alt="Perfume" loading="lazy">
         </div>
         <div class="product-info">
           <h3>Luxury Perfume</h3>
           <p>Explore fragrances and bottle sizes.</p>
-          <a class="product-link haptic" href="https://ajiio.in/4cr4ztx" target="_blank" rel="sponsored noopener">Grab Deal on Ajio →</a>
+          <a class="product-link haptic" href="https://bitli.in/WQx0Le5" target="_blank" rel="sponsored noopener">Grab Deal on Nykaa →</a>
         </div>
       </article>
 
@@ -989,7 +1000,7 @@ function nextSlide() {
 
 function startSlider() {
   clearInterval(slideTimer);
-  slideTimer = setInterval(nextSlide, 6000); // Changes every 6 seconds
+  slideTimer = setInterval(nextSlide, 6000);
 }
 
 dots.forEach((dot, idx) => {
