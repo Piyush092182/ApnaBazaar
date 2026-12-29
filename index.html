@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0a10">
 <title>ApnaBazaar | Shop Smart, Save More</title>
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ApnaBazaar">
+<link rel="apple-touch-icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
@@ -956,8 +962,8 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
   <section class="section reveal" id="contact">
     <div class="section-heading"><h2>Get In Touch</h2><p>Have a question? Contact us.</p></div>
     <div class="contact-links">
-      <a class="btn btn-primary haptic" href="https://wa.me/918252495340" target="_blank" rel="noopener">WhatsApp Us ↗</a>
-      <a class="btn btn-light haptic" href="https://www.instagram.com/_piyushhh_05" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="btn btn-primary haptic" href="https://wa.me/918252495340" target="_blank" rel="noopener">WhatsApp Us ↗️</a>
+      <a class="btn btn-light haptic" href="https://www.instagram.com/_piyushhh_05" target="_blank" rel="noopener">Instagram ↗️</a>
       <a class="btn btn-light haptic" href="mailto:Piyushtech1206@gmail.com">Email Us ✉</a>
     </div>
   </section>
@@ -967,7 +973,7 @@ footer p{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:12px}
   <div class="footer-brand">Apna<span>Bazaar</span></div>
   <div>Shop Smart. Save More. Smile More.</div>
   <p>This website contains affiliate links. We may earn a commission when you buy through them, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
-  <p class="footer-copy">© 2026 ApnaBazaar · Piyush Kumar Singh</p>
+  <p class="footer-copy">©️ 2026 ApnaBazaar · Piyush Kumar Singh</p>
 </footer>
 
 <script>
@@ -1066,6 +1072,13 @@ searchForm.addEventListener("submit", event => {
 });
 
 searchInput.addEventListener("input", filterProducts);
+
+// 5. PWA App Install
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js');
+  });
+}
 </script>
 </body>
 </html>
